@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Relive Demo">
+  <trk>
+    <name>Sample Route Taipei</name>
+    <trkseg>
+      <trkpt lat="25.0330" lon="121.5654"><time>2026-06-14T08:00:00Z</time></trkpt>
+      <trkpt lat="25.0345" lon="121.5670"><time>2026-06-14T08:02:00Z</time></trkpt>
+      <trkpt lat="25.0360" lon="121.5690"><time>2026-06-14T08:04:00Z</time></trkpt>
+      <trkpt lat="25.0375" lon="121.5710"><time>2026-06-14T08:06:00Z</time></trkpt>
+      <trkpt lat="25.0390" lon="121.5730"><time>2026-06-14T08:08:00Z</time></trkpt>
+      <trkpt lat="25.0405" lon="121.5750"><time>2026-06-14T08:10:00Z</time></trkpt>
+      <trkpt lat="25.0420" lon="121.5770"><time>2026-06-14T08:12:00Z</time></trkpt>
+      <trkpt lat="25.0435" lon="121.5790"><time>2026-06-14T08:14:00Z</time></trkpt>
+      <trkpt lat="25.0450" lon="121.5810"><time>2026-06-14T08:16:00Z</time></trkpt>
+      <trkpt lat="25.0465" lon="121.5830"><time>2026-06-14T08:18:00Z</time></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

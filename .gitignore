@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 虛擬環境
+.venv/
+venv/
+env/
+
+# 輸出影片（使用者本機生成）
+output/
+*.mp4
+*.avi
+*.mov
+
+# IDE / 編輯器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 作業系統
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 環境變數與機密
+.env
+.env.*
+*.key
+credentials.json
+
+# PyInstaller 暫存
+*.spec.bak
