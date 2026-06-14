@@ -1,1 +1,1 @@
-"""Relive-style GPS route video generator."""
+"""Remember GPS route video generator."""

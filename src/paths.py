@@ -17,7 +17,7 @@ def app_root() -> Path:
 def default_output_path() -> Path:
     output_dir = app_root() / "output"
     output_dir.mkdir(parents=True, exist_ok=True)
-    return output_dir / "relive_video.mp4"
+    return output_dir / "remember_video.mp4"
 
 
 def configure_runtime() -> None:

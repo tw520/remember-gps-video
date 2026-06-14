@@ -57,7 +57,7 @@ exe = EXE(
     a.zipfiles,
     a.datas,
     [],
-    name="ReliveVideoGenerator",
+    name="RememberVideoGenerator",
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,

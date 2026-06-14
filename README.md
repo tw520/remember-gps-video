@@ -1,6 +1,6 @@
-# Relive 路線影片生成器
+# Remember 路線影片生成器
 
-匯入含時間的 GPS 軌跡與照片，生成類似 [Relive](https://www.relive.cc/) 的動態路線影片。可設定 **9:16 / 16:9** 比例與 **720p / 1080p** 畫質。
+匯入含時間的 GPS 軌跡與照片，生成動態路線回顧影片。可設定 **9:16 / 16:9** 比例與 **720p / 1080p** 畫質。
 
 ## 功能
 
@@ -13,7 +13,7 @@
 ## 安裝
 
 ```bash
-cd Relive
+cd Remember
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
@@ -80,13 +80,13 @@ python cli.py samples/demo_route.gpx -o output/demo.mp4 --preset "16:9 720p" --d
 ## 打包成 .exe（Windows）
 
 ```powershell
-cd Relive
+cd Remember
 .venv\Scripts\activate
 pip install -r requirements-build.txt
-pyinstaller ReliveVideoGenerator.spec
+pyinstaller RememberVideoGenerator.spec
 ```
 
-完成後執行檔位於 `dist\ReliveVideoGenerator.exe`。首次執行解壓較慢屬正常現象；生成影片時仍需連線以下載地圖。
+完成後執行檔位於 `dist\RememberVideoGenerator.exe`。首次執行解壓較慢屬正常現象；生成影片時仍需連線以下載地圖。
 
 ## 注意事項
 

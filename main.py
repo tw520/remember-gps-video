@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Relive 風格 GPS 路線影片生成器 — 圖形介面入口。"""
+"""Remember GPS 路線影片生成器 — 圖形介面入口。"""
 
 from __future__ import annotations
 
@@ -51,10 +51,10 @@ from src.video_generator import generate_video
 configure_runtime()
 
 
-class ReliveApp(tk.Tk):
+class RememberApp(tk.Tk):
     def __init__(self) -> None:
         super().__init__()
-        self.title("Relive 路線影片生成器")
+        self.title("Remember 路線影片生成器")
         self.geometry("720x540")
         self.minsize(640, 500)
 
@@ -76,7 +76,7 @@ class ReliveApp(tk.Tk):
         root = ttk.Frame(self)
         root.pack(fill=tk.BOTH, expand=True, padx=16, pady=16)
 
-        ttk.Label(root, text="Relive 風格路線影片生成器", font=("Microsoft JhengHei UI", 16, "bold")).pack(
+        ttk.Label(root, text="Remember 路線影片生成器", font=("Microsoft JhengHei UI", 16, "bold")).pack(
             anchor=tk.W, pady=(0, 12)
         )
         ttk.Label(
@@ -259,7 +259,7 @@ class ReliveApp(tk.Tk):
 
 
 def main() -> None:
-    app = ReliveApp()
+    app = RememberApp()
     app.mainloop()
 
 

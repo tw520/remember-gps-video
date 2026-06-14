@@ -13,9 +13,9 @@ from src.video_generator import generate_video
 
 
 def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(description="Relive 風格 GPS 路線影片生成器")
+    parser = argparse.ArgumentParser(description="Remember GPS 路線影片生成器")
     parser.add_argument("gps", help="GPS 軌跡檔 (.gpx 或 .csv)")
-    parser.add_argument("-o", "--output", default="output/relive_video.mp4", help="輸出 MP4 路徑")
+    parser.add_argument("-o", "--output", default="output/remember_video.mp4", help="輸出 MP4 路徑")
     parser.add_argument("-p", "--photos", nargs="*", default=[], help="照片檔案或資料夾")
     parser.add_argument(
         "--preset",
